@@ -1,0 +1,249 @@
+body {
+  font-family: "Roboto", sans-serif;
+  --padding: 1em;
+  background-color: #ffffff;
+}
+
+/* ----- search related css -----*/
+.search-bar {
+  display: flex;
+  align-items: center;
+  padding: var(--padding);
+  border-radius: 2em;
+  background: #f6f6f6;
+  margin: 1em;
+  transition: background 1s;
+}
+
+.search-bar:focus-within {
+  background: #ffffff;
+  border-radius: 0;
+  margin: 0;
+  padding: 2em 1em 2em 1em;
+  border-bottom: 1px solid #333333;
+
+}
+
+.search-input {
+  font-size: 1em;
+  color: #333333;
+  margin-left: var(--padding);
+  outline: none;
+  border: none;
+  background: transparent;
+}
+
+/*---------- Add - related CSS ----------*/
+#add {
+  margin: 1em;
+}
+
+.add-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  padding: var(--padding);
+  border-radius: 2em;
+  background: #f6f6f6;
+  overflow: hidden;
+  position: relative;
+  border: none;
+  cursor: pointer;
+  appearance: none;
+  color: #333333;
+  font-size: 1em;
+}
+
+
+/*----------- contacts bar ----------*/
+.contact-bar {
+  display: flex;
+  background-color: #f6f6f6;
+  margin: 0.25em 1em;
+  padding: 1em;
+  align-items: center;
+}
+
+.contact-bar:first-child {
+  border-top-left-radius: 2em;
+  border-top-right-radius: 2em;
+}
+
+.contact-bar:last-child {
+  border-bottom-left-radius: 2em;
+  border-bottom-right-radius: 2em;
+}
+
+.contact-bar:only-child {
+  border-radius: 2em;
+}
+
+.contacts-bar-info,
+.edit-header p, .delete-header{
+  text-align: left;
+  margin-left: 1em;
+  margin-right: auto;
+}
+
+.delete-header{
+  margin-right:1em;
+  margin-bottom: 1em;
+  display:flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.contact-bar.show-delete .profile-circle{
+  margin-left: 1em;
+}
+
+/*----- profile-circle -----*/
+.profile-circle {
+  width: 3em;
+  height: 3em;
+  border-radius: 50%;
+  background: #164183;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.profile-initials {
+  position: absolute;
+  text-align: center;
+  color: #ffffff;
+}
+
+/*---------- edit section ----------*/
+
+.edit-header {
+  display: flex;
+  margin: 0.25em 1em;
+  padding: 1em;
+  align-items: center;
+
+  .save {
+    padding: 0.5em 1em;
+    font-size: 1em;
+    border-radius: 2em;
+    background: #287fc7;
+
+    &:active {
+      opacity: 0.7;
+    }
+  }
+}
+
+.edit-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25em;
+  margin: 1em;
+
+  input {
+    padding: 1em;
+    border-radius: 2em;
+    border: 1px solid #616161;
+    background: transparent;
+    color: #616161
+  }
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 1em;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+}
+
+.profile-info {
+  margin-top: 1em;
+  gap: 1em;
+  width: 100%;        
+  display: flex;
+  flex-direction: column;
+}
+
+.profile .name {
+  font-size: 3em;
+  font-weight: 600;
+  color: #404040;
+  margin: 0.5em 0 1em;
+  text-align: center;   
+}
+
+.profile .profile-circle {
+  width: 10em;
+  height: 10em;
+  border-radius: 50%;
+  background: #164183;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile .profile-initials {
+  font-size: 4em;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.profile .call-bar {
+  width: 100%;
+  background: #f6f6f6;
+  border-radius: 0.75em;
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+  padding: 1em;
+  color: #333333;
+  box-sizing: border-box;
+  border: none;
+}
+
+.profile .address {
+  width: 100%;
+  background: #f6f6f6;
+  border-radius: 0.75em;
+  display: flex;
+  align-items: center;
+  padding: 1em;
+  color: #333333;
+  box-sizing: border-box;
+  border: none;
+  height: auto;
+}
+
+.profile-field {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 0.5em;
+}
+
+.field-label {
+  font-size: 1em;
+  color: #888888;
+  margin-bottom: 0.25em;
+  padding-left: 0.5em;
+  display: flex;
+  flex-direction: flex-start;
+
+}
+
+.profile-info {
+  margin-top: 1em;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25em;
+}

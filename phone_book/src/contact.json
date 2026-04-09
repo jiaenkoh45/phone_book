@@ -1,0 +1,72 @@
+[
+  {
+    "firstName": "Aisha",
+    "lastName": "Rahman",
+    "initials": "AR",
+    "phone": "+60 12-345 6789",
+    "address": "12, Jalan Diplomatik 3/4, Putrajaya, 62050"
+  },
+  {
+    "firstName": "Benjamin",
+    "lastName": "Hartley",
+    "initials": "BH",
+    "phone": "+60 11-234 5678",
+    "address": "45, Jalan Ampang, Kuala Lumpur, 50450"
+  },
+  {
+    "firstName": "Chloe",
+    "lastName": "Tan",
+    "initials": "CT",
+    "phone": "+60 16-789 0123",
+    "address": "88, Jalan SS2/24, Petaling Jaya, 47300"
+  },
+  {
+    "firstName": "David",
+    "lastName": "Lim",
+    "initials": "DL",
+    "phone": "+60 19-456 7890",
+    "address": "3, Lorong Gurney, Georgetown, Penang, 10250"
+  },
+  {
+    "firstName": "Elena",
+    "lastName": "Vasquez",
+    "initials": "EV",
+    "phone": "+60 17-321 0987",
+    "address": "22, Jalan Bukit Bintang, Kuala Lumpur, 55100"
+  },
+  {
+    "firstName": "Farhan",
+    "lastName": "Ismail",
+    "initials": "FI",
+    "phone": "+60 18-654 3210",
+    "address": "7, Jalan Laksamana, Melaka, 75000"
+  },
+  {
+    "firstName": "Grace",
+    "lastName": "Wong",
+    "initials": "GW",
+    "phone": "+60 13-567 8901",
+    "address": "19, Jalan Telawi 2, Bangsar, Kuala Lumpur, 59100"
+  },
+  {
+    "firstName": "Hassan",
+    "lastName": "Ali",
+    "initials": "HA",
+    "phone": "+60 11-890 1234",
+    "address": "5, Persiaran Perdana, Presint 2, Putrajaya, 62100"
+  },
+  {
+    "firstName": "Irene",
+    "lastName": "Chen",
+    "initials": "IC",
+    "phone": "+60 16-012 3456",
+    "address": "31, Jalan Masjid India, Kuala Lumpur, 50100"
+  },
+  {
+    "firstName": "James",
+    "lastName": "Park",
+    "initials": "JP",
+    "phone": "+60 19-678 9012",
+    "address": "14, Jalan Kerinchi, Bangsar South, Kuala Lumpur, 59200"
+  }
+]
